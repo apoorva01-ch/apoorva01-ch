@@ -1,16 +1,68 @@
-## Hi there 👋
+# Apoorva
 
-<!--
-**apoorva01-ch/apoorva01-ch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+BCA Final Year Student | Full Stack Developer
 
-Here are some ideas to get you started:
+I enjoy building real-world web applications — from inventory systems to 
+e-commerce platforms. My work spans both frontend and backend development, 
+with hands-on experience in PHP, MySQL, and modern frontend technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## About Me
+
+- Currently pursuing BCA (3rd Year)
+- Completed an internship where I built a full-stack Library Management System
+- Comfortable working across the full stack — UI design to database management
+- Always looking to improve my skills and take on new challenges
+- Open to internships and entry-level opportunities
+
+---
+
+## Tech Stack
+
+**Frontend**
+HTML, CSS, JavaScript, Bootstrap
+
+**Backend**
+PHP
+
+**Database**
+MySQL
+
+**Tools & Environment**
+XAMPP, Git, GitHub
+
+---
+
+## Projects
+
+### Leafora — Online Plant Store
+A full-stack e-commerce platform with product listings, cart, wishlist, 
+order history and a complete admin panel for managing products, orders, 
+users and customer messages.
+
+Live: (https://leafora.infinityfreeapp.com/) |(https://github.com/apoorva01-ch/leafora_plant-store)
+
+---
+
+### Library Management System
+A web-based library system with separate portals for students and admin. 
+Students can register, log in and browse available books. Admin can manage 
+the complete book inventory with full CRUD operations.
+
+(https://github.com/apoorva01-ch/library_management_system)
+
+---
+
+### Medical Inventory System
+A medical store management system with Admin and Pharmacist/Staff login. 
+Covers medicine management, supplier records, stock tracking and order/sales management.
+
+(https://github.com/apoorva01-ch/medical_inventory)
+
+---
+
+## Connect With Me
+
+LinkedIn: [linkedin.com/in/apoorva-chhabra-92442834a ]
+Email: [apoorvachhabra67@gmail.com]
